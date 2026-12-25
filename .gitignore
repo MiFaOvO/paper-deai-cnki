@@ -1,0 +1,23 @@
+# 防止误提交任何个人论文原稿、数据表或体检报告
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*report*.md
+*体检报告*.md
+*查重*
+*开题报告*
+*毕业论文*
+
+# Python 与系统临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
